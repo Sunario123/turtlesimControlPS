@@ -1,0 +1,295 @@
+[0.006s] Invoking command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages -DCMAKE_INSTALL_PREFIX=/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages
+[0.087s] -- The C compiler identification is GNU 11.4.0
+[0.183s] -- The CXX compiler identification is GNU 11.4.0
+[0.190s] -- Detecting C compiler ABI info
+[0.268s] -- Detecting C compiler ABI info - done
+[0.274s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.274s] -- Detecting C compile features
+[0.275s] -- Detecting C compile features - done
+[0.279s] -- Detecting CXX compiler ABI info
+[0.370s] -- Detecting CXX compiler ABI info - done
+[0.375s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.375s] -- Detecting CXX compile features
+[0.376s] -- Detecting CXX compile features - done
+[0.380s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.494s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.558s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.599s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.604s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.611s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.622s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.634s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.665s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.667s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.733s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.755s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.782s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.789s] -- Looking for pthread.h
+[0.853s] -- Looking for pthread.h - found
+[0.854s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.916s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.917s] -- Found Threads: TRUE  
+[0.958s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.147s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.392s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.490s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.506s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.507s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.529s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.529s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.529s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.530s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.546s] -- Found PythonExtra: .so  
+[1.582s] -- Configuring done
+[1.602s] -- Generating done
+[1.610s] -- Build files have been written to: /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
+[1.618s] Invoked command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages -DCMAKE_INSTALL_PREFIX=/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages
+[1.619s] Invoking command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages -- -j16 -l16
+[1.649s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.658s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.664s] [  4%] Built target ament_cmake_python_copy_global_messages
+[1.804s] running egg_info
+[1.804s] creating global_messages.egg-info
+[1.804s] writing global_messages.egg-info/PKG-INFO
+[1.804s] writing dependency_links to global_messages.egg-info/dependency_links.txt
+[1.804s] writing top-level names to global_messages.egg-info/top_level.txt
+[1.805s] writing manifest file 'global_messages.egg-info/SOURCES.txt'
+[1.806s] reading manifest file 'global_messages.egg-info/SOURCES.txt'
+[1.806s] writing manifest file 'global_messages.egg-info/SOURCES.txt'
+[1.824s] [  4%] Built target ament_cmake_python_build_global_messages_egg
+[1.875s] [  4%] Built target global_messages__cpp
+[1.879s] [  6%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/swerve_module_states__functions.c.o[0m
+[1.879s] [  8%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/controller__functions.c.o[0m
+[1.880s] [ 10%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/swerve_module_state__functions.c.o[0m
+[1.881s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.881s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.881s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.917s] [ 19%] [32m[1mLinking C shared library libglobal_messages__rosidl_generator_c.so[0m
+[1.945s] [ 19%] Built target global_messages__rosidl_generator_c
+[1.952s] [ 21%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.952s] [ 23%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.953s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.080s] [ 29%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/controller__type_support.cpp.o[0m
+[2.080s] [ 29%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/swerve_module_states__type_support.cpp.o[0m
+[2.081s] [ 31%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/swerve_module_state__type_support.cpp.o[0m
+[2.089s] [ 34%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/controller__type_support.cpp.o[0m
+[2.092s] [ 38%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/swerve_module_state__type_support.cpp.o[0m
+[2.092s] [ 38%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/swerve_module_states__type_support.cpp.o[0m
+[2.096s] [ 42%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/swerve_module_states__type_support.cpp.o[0m
+[2.096s] [ 42%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/swerve_module_state__type_support.cpp.o[0m
+[2.096s] [ 44%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/controller__type_support.cpp.o[0m
+[2.148s] [ 46%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/swerve_module_states__type_support.cpp.o[0m
+[2.149s] [ 48%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/controller__type_support.cpp.o[0m
+[2.149s] [ 51%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/swerve_module_state__type_support.cpp.o[0m
+[2.177s] [ 53%] [32m[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_c.so[0m
+[2.181s] [ 55%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/controller__type_support.c.o[0m
+[2.181s] [ 57%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/swerve_module_state__type_support.c.o[0m
+[2.182s] [ 59%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/swerve_module_states__type_support.c.o[0m
+[2.219s] [ 61%] [32m[1mLinking C shared library libglobal_messages__rosidl_typesupport_introspection_c.so[0m
+[2.222s] [ 61%] Built target global_messages__rosidl_typesupport_c
+[2.228s] [ 63%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/controller__type_support_c.cpp.o[0m
+[2.230s] [ 65%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/swerve_module_state__type_support_c.cpp.o[0m
+[2.230s] [ 68%] [32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/swerve_module_states__type_support_c.cpp.o[0m
+[2.256s] [ 68%] Built target global_messages__rosidl_typesupport_introspection_c
+[2.358s] [ 70%] [32m[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_cpp.so[0m
+[2.394s] [ 70%] Built target global_messages__rosidl_typesupport_cpp
+[2.465s] [ 72%] [32m[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_introspection_cpp.so[0m
+[2.468s] [ 74%] [32m[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.522s] [ 74%] Built target global_messages__rosidl_typesupport_fastrtps_cpp
+[2.523s] [ 74%] Built target global_messages__rosidl_typesupport_introspection_cpp
+[2.524s] [ 76%] [32m[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_fastrtps_c.so[0m
+[2.578s] [ 76%] Built target global_messages__rosidl_typesupport_fastrtps_c
+[2.595s] [ 76%] Built target global_messages
+[2.613s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.916s] [ 78%] Built target global_messages__py
+[2.930s] [ 85%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_swerve_module_state_s.c.o[0m
+[2.930s] [ 85%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_controller_s.c.o[0m
+[2.930s] [ 85%] [32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_swerve_module_states_s.c.o[0m
+[3.005s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/global_messages/libglobal_messages__rosidl_generator_py.so[0m
+[3.039s] [ 87%] Built target global_messages__rosidl_generator_py
+[3.055s] [ 91%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.055s] [ 91%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_c.c.o[0m
+[3.055s] [ 93%] [32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.117s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.119s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.120s] [100%] [32m[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.144s] [100%] Built target global_messages__rosidl_typesupport_fastrtps_c__pyext
+[3.144s] [100%] Built target global_messages__rosidl_typesupport_c__pyext
+[3.145s] [100%] Built target global_messages__rosidl_typesupport_introspection_c__pyext
+[3.155s] Invoked command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages -- -j16 -l16
+[3.163s] Invoking command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
+[3.169s] -- Install configuration: ""
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/rosidl_interfaces/global_messages
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_states.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_state.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__functions.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__functions.c
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__functions.c
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__functions.c
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__functions.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__functions.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__struct.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__struct.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/controller.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_c__visibility_control.h
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/library_path.sh
+[3.170s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/library_path.dsv
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_c.so
+[3.171s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_c.so" to ""
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_fastrtps_c.h
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_fastrtps_c.h
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_fastrtps_c.h
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_c.so
+[3.171s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_c.so" to ""
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_states.hpp
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/controller.hpp
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_state.hpp
+[3.171s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.171s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__traits.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__builder.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__builder.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__struct.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__builder.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__traits.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__traits.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__struct.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.hpp
+[3.172s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.172s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.172s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_fastrtps_cpp.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/dds_fastrtps
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_fastrtps_cpp.hpp
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.172s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_cpp.so
+[3.172s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.172s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.173s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.173s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_introspection_c.h
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.c
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.c
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_introspection_c.h
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.c
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_introspection_c.h
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_c.so
+[3.173s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_c.so" to ""
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_c.so
+[3.173s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_c.so" to ""
+[3.173s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages
+[3.173s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg
+[3.173s] -- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_introspection_cpp.hpp
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.cpp
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.cpp
+[3.173s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_introspection_cpp.hpp
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.cpp
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_introspection_cpp.hpp
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_cpp.so
+[3.174s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_cpp.so" to ""
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_cpp.so
+[3.174s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_cpp.so" to ""
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/pythonpath.sh
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/pythonpath.dsv
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/PKG-INFO
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/top_level.txt
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages
+[3.174s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller.py
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state.py
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states.py
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller_s.c
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state_s.c
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/__init__.py
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states_s.c
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/__init__.py
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/libglobal_messages__rosidl_generator_py.so
+[3.175s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_c.c
+[3.200s] Listing '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages'...
+[3.200s] Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/__init__.py'...
+[3.200s] Listing '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg'...
+[3.200s] Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/__init__.py'...
+[3.200s] Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller.py'...
+[3.200s] Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state.py'...
+[3.200s] Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states.py'...
+[3.203s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.204s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.204s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.204s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_py.so
+[3.204s] -- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_py.so" to ""
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/Controller.idl
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleState.idl
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleStates.idl
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/Controller.msg
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleState.msg
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleStates.msg
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/package_run_dependencies/global_messages
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/parent_prefix_path/global_messages
+[3.204s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/ament_prefix_path.sh
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/ament_prefix_path.dsv
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/path.sh
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/path.dsv
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.bash
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.sh
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.zsh
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.dsv
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/package.dsv
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/packages/global_messages
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cExport.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cExport-noconfig.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cExport.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cppExport.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.205s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cExport.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cExport.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cppExport.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cppExport.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cppExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_pyExport.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_pyExport-noconfig.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_libraries-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_targets-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.206s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messagesConfig.cmake
+[3.207s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messagesConfig-version.cmake
+[3.207s] -- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/package.xml
+[3.208s] Invoked command in '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages

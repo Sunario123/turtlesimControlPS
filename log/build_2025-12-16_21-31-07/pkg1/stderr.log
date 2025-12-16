@@ -1,0 +1,4 @@
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:[m[K In member function ‘[01m[Kvoid JoyPublisher::joyCallback(sensor_msgs::msg::Joy_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:33:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   33 |       bool [01;35m[Kflag[m[K = false;
+      |            [01;35m[K^~~~[m[K

@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-39d9ce889870f8fff969.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "global_messages__py",
+					"jsonFile" : "directory-global_messages__py-b1382e22db73960857ec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "global_messages",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_global_messages_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_global_messages_egg-cc6129df90ff68e0d574.json",
+					"name" : "ament_cmake_python_build_global_messages_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_global_messages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_global_messages-4e029b255adece4c9a70.json",
+					"name" : "ament_cmake_python_copy_global_messages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages-44c8c12c42c97078a54d.json",
+					"name" : "global_messages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__cpp-4ba6b461c64be1855ef6.json",
+					"name" : "global_messages__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "global_messages__py::@581fcce38a8afd3488bd",
+					"jsonFile" : "target-global_messages__py-7653e859d9f57266d5fb.json",
+					"name" : "global_messages__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_generator_c-5cb6ba63c8d1fff5eca9.json",
+					"name" : "global_messages__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_generator_py-fc451888c19eb3449115.json",
+					"name" : "global_messages__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_c-28842d1a14d07d5b4edd.json",
+					"name" : "global_messages__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_c__pyext-bc2128555eab3caadd80.json",
+					"name" : "global_messages__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_cpp-dcbafb2797b73194cfb8.json",
+					"name" : "global_messages__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_fastrtps_c-2d4d638f03b5334415c1.json",
+					"name" : "global_messages__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_fastrtps_c__pyext-23d145f35f025df38dab.json",
+					"name" : "global_messages__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_fastrtps_cpp-d6829ad02d3fe5864577.json",
+					"name" : "global_messages__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_introspection_c-dac88f5581d227947417.json",
+					"name" : "global_messages__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_introspection_c__pyext-a55b132c3869324c28ce.json",
+					"name" : "global_messages__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages__rosidl_typesupport_introspection_cpp-e2b1899e90f4eb63860e.json",
+					"name" : "global_messages__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_messages_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_messages_uninstall-9631b0e20a5e9a8bed38.json",
+					"name" : "global_messages_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6a21588e57ef63bdd321.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages",
+		"source" : "/home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

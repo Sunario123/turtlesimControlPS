@@ -1,7 +1,7 @@
 CMakeFiles/node.dir/src/node.cpp.o: \
- /home/budiman/RIVAL/cdc/src/pkg1/src/node.cpp /usr/include/stdc-predef.h \
- /usr/include/c++/11/chrono /usr/include/c++/11/ratio \
- /usr/include/c++/11/type_traits \
+ /home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp \
+ /usr/include/stdc-predef.h /usr/include/c++/11/chrono \
+ /usr/include/c++/11/ratio /usr/include/c++/11/type_traits \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -185,10 +185,6 @@ CMakeFiles/node.dir/src/node.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/termios-tcflow.h \
  /usr/include/x86_64-linux-gnu/bits/termios-misc.h \
  /usr/include/x86_64-linux-gnu/sys/ttydefaults.h \
- /usr/local/include/libusbp-1/libusbp.hpp \
- /usr/local/include/libusbp-1/libusbp.h \
- /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h \
- /usr/include/c++/11/cstddef \
  /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp \
  /usr/include/c++/11/csignal /usr/include/signal.h \
  /usr/include/x86_64-linux-gnu/bits/signum-generic.h \
@@ -251,6 +247,7 @@ CMakeFiles/node.dir/src/node.cpp.o: \
  /opt/ros/humble/include/rcl/rcl/guard_condition.h \
  /opt/ros/humble/include/rcl/rcl/allocator.h \
  /opt/ros/humble/include/rcutils/rcutils/allocator.h \
+ /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h \
  /opt/ros/humble/include/rcutils/rcutils/macros.h \
  /opt/ros/humble/include/rcutils/rcutils/testing/fault_injection.h \
  /opt/ros/humble/include/rcutils/rcutils/visibility_control.h \
@@ -647,12 +644,12 @@ CMakeFiles/node.dir/src/node.cpp.o: \
  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/header__traits.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joy__type_support.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/controller.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/detail/controller__builder.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/detail/controller__traits.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.hpp \
- /home/budiman/RIVAL/cdc/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/controller.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__builder.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__traits.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.hpp \
+ /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_cpp__visibility_control.hpp \
  /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/twist.hpp \
  /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/twist__struct.hpp \
  /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/vector3__struct.hpp \

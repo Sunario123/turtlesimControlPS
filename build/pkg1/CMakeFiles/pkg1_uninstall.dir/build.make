@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/budiman/RIVAL/cdc/src/pkg1
+CMAKE_SOURCE_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/budiman/RIVAL/cdc/build/pkg1
+CMAKE_BINARY_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1
 
 # Utility rule file for pkg1_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/pkg1_uninstall.dir/compiler_depend.make
 include CMakeFiles/pkg1_uninstall.dir/progress.make
 
 CMakeFiles/pkg1_uninstall:
-	/usr/bin/cmake -P /home/budiman/RIVAL/cdc/build/pkg1/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 pkg1_uninstall: CMakeFiles/pkg1_uninstall
 pkg1_uninstall: CMakeFiles/pkg1_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/pkg1_uninstall.dir/clean:
 .PHONY : CMakeFiles/pkg1_uninstall.dir/clean
 
 CMakeFiles/pkg1_uninstall.dir/depend:
-	cd /home/budiman/RIVAL/cdc/build/pkg1 && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/budiman/RIVAL/cdc/src/pkg1 /home/budiman/RIVAL/cdc/src/pkg1 /home/budiman/RIVAL/cdc/build/pkg1 /home/budiman/RIVAL/cdc/build/pkg1 /home/budiman/RIVAL/cdc/build/pkg1/CMakeFiles/pkg1_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1 && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1 /home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1 /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1 /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1 /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1/CMakeFiles/pkg1_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/pkg1_uninstall.dir/depend
 

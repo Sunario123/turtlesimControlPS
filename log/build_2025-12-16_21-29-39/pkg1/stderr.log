@@ -1,0 +1,10 @@
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:[m[K In member function ‘[01m[Kvoid JoyPublisher::joyCallback(sensor_msgs::msg::Joy_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:40:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   40 |       bool [01;35m[Kflag[m[K = false;
+      |            [01;35m[K^~~~[m[K
+/usr/bin/ld: CMakeFiles/node.dir/src/node.cpp.o: in function `JoyPublisher::joyCallback(std::shared_ptr<sensor_msgs::msg::Joy_<std::allocator<void> > >)':
+node.cpp:(.text._ZN12JoyPublisher11joyCallbackESt10shared_ptrIN11sensor_msgs3msg4Joy_ISaIvEEEE[_ZN12JoyPublisher11joyCallbackESt10shared_ptrIN11sensor_msgs3msg4Joy_ISaIvEEEE]+0x610): undefined reference to `discover_STM[abi:cxx11](unsigned short, unsigned short)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/node.dir/build.make:183: node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

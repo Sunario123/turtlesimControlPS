@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/node.dir/src/node.cpp.o[0m
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:[m[K In member function ‘[01m[Kvoid JoyPublisher::joyCallback(sensor_msgs::msg::Joy_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:33:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   33 |       bool [01;35m[Kflag[m[K = false;
+      |            [01;35m[K^~~~[m[K
+[100%] [32m[1mLinking CXX executable node[0m
+[100%] Built target node
+-- Install configuration: ""
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/lib/pkg1/node
+-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/lib/pkg1/node" to ""
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/ament_index/resource_index/package_run_dependencies/pkg1
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/ament_index/resource_index/parent_prefix_path/pkg1
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/environment/ament_prefix_path.sh
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/environment/ament_prefix_path.dsv
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/environment/path.sh
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/environment/path.dsv
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/local_setup.bash
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/local_setup.sh
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/local_setup.zsh
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/local_setup.dsv
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/package.dsv
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/ament_index/resource_index/packages/pkg1
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/cmake/pkg1Config.cmake
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/cmake/pkg1Config-version.cmake
+-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1/share/pkg1/package.xml

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/budiman/RIVAL/cdc/src/global_messages
+CMAKE_SOURCE_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/budiman/RIVAL/cdc/build/global_messages
+CMAKE_BINARY_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
 
 # Utility rule file for global_messages__py.
 
@@ -125,8 +125,8 @@ rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fas
 rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/std_msgs/msg/UInt8MultiArray.idl
 rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/builtin_interfaces/msg/Time.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/budiman/RIVAL/cdc/build/global_messages/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
-	cd /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/budiman/RIVAL/cdc/build/global_messages/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
 rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c: rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c
@@ -174,10 +174,10 @@ global_messages__py/CMakeFiles/global_messages__py.dir/build: global_messages__p
 .PHONY : global_messages__py/CMakeFiles/global_messages__py.dir/build
 
 global_messages__py/CMakeFiles/global_messages__py.dir/clean:
-	cd /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py && $(CMAKE_COMMAND) -P CMakeFiles/global_messages__py.dir/cmake_clean.cmake
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py && $(CMAKE_COMMAND) -P CMakeFiles/global_messages__py.dir/cmake_clean.cmake
 .PHONY : global_messages__py/CMakeFiles/global_messages__py.dir/clean
 
 global_messages__py/CMakeFiles/global_messages__py.dir/depend:
-	cd /home/budiman/RIVAL/cdc/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/budiman/RIVAL/cdc/src/global_messages /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py /home/budiman/RIVAL/cdc/build/global_messages /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py/CMakeFiles/global_messages__py.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py/CMakeFiles/global_messages__py.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : global_messages__py/CMakeFiles/global_messages__py.dir/depend
 

@@ -1,11 +1,11 @@
 {
   "package_name": "global_messages",
-  "output_dir": "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_typesupport_c/global_messages",
+  "output_dir": "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_typesupport_c/global_messages",
   "template_dir": "/opt/ros/humble/share/rosidl_typesupport_c/resource",
   "idl_tuples": [
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages:msg/Controller.idl",
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages:msg/SwerveModuleState.idl",
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages:msg/SwerveModuleStates.idl"
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages:msg/Controller.idl",
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages:msg/SwerveModuleState.idl",
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages:msg/SwerveModuleStates.idl"
   ],
   "ros_interface_dependencies": [
     "std_msgs:/opt/ros/humble/share/std_msgs/msg/Bool.idl",
@@ -48,9 +48,9 @@
     "/opt/ros/humble/share/rosidl_typesupport_c/resource/idl__type_support.cpp.em",
     "/opt/ros/humble/share/rosidl_typesupport_c/resource/msg__type_support.cpp.em",
     "/opt/ros/humble/share/rosidl_typesupport_c/resource/srv__type_support.cpp.em",
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages/msg/Controller.idl",
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages/msg/SwerveModuleState.idl",
-    "/home/budiman/RIVAL/cdc/build/global_messages/rosidl_adapter/global_messages/msg/SwerveModuleStates.idl",
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages/msg/Controller.idl",
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages/msg/SwerveModuleState.idl",
+    "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_adapter/global_messages/msg/SwerveModuleStates.idl",
     "/opt/ros/humble/share/std_msgs/msg/Bool.idl",
     "/opt/ros/humble/share/std_msgs/msg/Byte.idl",
     "/opt/ros/humble/share/std_msgs/msg/ByteMultiArray.idl",

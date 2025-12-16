@@ -1,8 +1,8 @@
-# Install script for directory: /home/budiman/RIVAL/cdc/build/global_messages/global_messages__py
+# Install script for directory: /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/budiman/RIVAL/cdc/install/global_messages")
+  set(CMAKE_INSTALL_PREFIX "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

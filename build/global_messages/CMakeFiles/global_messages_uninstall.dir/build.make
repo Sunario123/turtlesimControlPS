@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/budiman/RIVAL/cdc/src/global_messages
+CMAKE_SOURCE_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/budiman/RIVAL/cdc/build/global_messages
+CMAKE_BINARY_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
 
 # Utility rule file for global_messages_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/global_messages_uninstall.dir/compiler_depend.make
 include CMakeFiles/global_messages_uninstall.dir/progress.make
 
 CMakeFiles/global_messages_uninstall:
-	/usr/bin/cmake -P /home/budiman/RIVAL/cdc/build/global_messages/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 global_messages_uninstall: CMakeFiles/global_messages_uninstall
 global_messages_uninstall: CMakeFiles/global_messages_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/global_messages_uninstall.dir/clean:
 .PHONY : CMakeFiles/global_messages_uninstall.dir/clean
 
 CMakeFiles/global_messages_uninstall.dir/depend:
-	cd /home/budiman/RIVAL/cdc/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/budiman/RIVAL/cdc/src/global_messages /home/budiman/RIVAL/cdc/src/global_messages /home/budiman/RIVAL/cdc/build/global_messages /home/budiman/RIVAL/cdc/build/global_messages /home/budiman/RIVAL/cdc/build/global_messages/CMakeFiles/global_messages_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/CMakeFiles/global_messages_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/global_messages_uninstall.dir/depend
 

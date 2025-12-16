@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/budiman/RIVAL/cdc/src/global_messages
+CMAKE_SOURCE_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/budiman/RIVAL/cdc/build/global_messages
+CMAKE_BINARY_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
 
 # Utility rule file for ament_cmake_python_copy_global_messages.
 
@@ -67,7 +67,7 @@ include CMakeFiles/ament_cmake_python_copy_global_messages.dir/compiler_depend.m
 include CMakeFiles/ament_cmake_python_copy_global_messages.dir/progress.make
 
 CMakeFiles/ament_cmake_python_copy_global_messages:
-	/usr/bin/cmake -E copy_directory /home/budiman/RIVAL/cdc/build/global_messages/rosidl_generator_py/global_messages /home/budiman/RIVAL/cdc/build/global_messages/ament_cmake_python/global_messages/global_messages
+	/usr/bin/cmake -E copy_directory /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/rosidl_generator_py/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/ament_cmake_python/global_messages/global_messages
 
 ament_cmake_python_copy_global_messages: CMakeFiles/ament_cmake_python_copy_global_messages
 ament_cmake_python_copy_global_messages: CMakeFiles/ament_cmake_python_copy_global_messages.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/ament_cmake_python_copy_global_messages.dir/clean:
 .PHONY : CMakeFiles/ament_cmake_python_copy_global_messages.dir/clean
 
 CMakeFiles/ament_cmake_python_copy_global_messages.dir/depend:
-	cd /home/budiman/RIVAL/cdc/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/budiman/RIVAL/cdc/src/global_messages /home/budiman/RIVAL/cdc/src/global_messages /home/budiman/RIVAL/cdc/build/global_messages /home/budiman/RIVAL/cdc/build/global_messages /home/budiman/RIVAL/cdc/build/global_messages/CMakeFiles/ament_cmake_python_copy_global_messages.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/CMakeFiles/ament_cmake_python_copy_global_messages.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ament_cmake_python_copy_global_messages.dir/depend
 

@@ -1,0 +1,457 @@
+[0.000000] (-) TimerEvent: {}
+[0.000422] (global_messages) JobQueued: {'identifier': 'global_messages', 'dependencies': OrderedDict()}
+[0.000447] (pkg1) JobQueued: {'identifier': 'pkg1', 'dependencies': OrderedDict([('global_messages', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages')])}
+[0.000644] (global_messages) JobStarted: {'identifier': 'global_messages'}
+[0.005464] (global_messages) JobProgress: {'identifier': 'global_messages', 'progress': 'cmake'}
+[0.005702] (global_messages) Command: {'cmd': ['/usr/bin/cmake', '/home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages', '-DCMAKE_INSTALL_PREFIX=/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages'], 'cwd': '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'narendra'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/narendra'), ('OLDPWD', '/home/narendra/Documents/rival'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '1973'), ('SYSTEMD_EXEC_PID', '2433'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5775'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'narendra'), ('JOURNAL_STREAM', '8:19116'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'narendra'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/naren-LOQ:@/tmp/.ICE-unix/2236,unix/naren-LOQ:/tmp/.ICE-unix/2236'), ('INVOCATION_ID', '3c0b36f2db964cbdaf3f5719ab53ff4c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3WL7H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:0f14191b-4307-4e30-b1ed-696f84f847a5'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.088035] (global_messages) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.100009] (-) TimerEvent: {}
+[0.183649] (global_messages) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.190299] (global_messages) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.200105] (-) TimerEvent: {}
+[0.268653] (global_messages) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.274485] (global_messages) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.275055] (global_messages) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.275726] (global_messages) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.279742] (global_messages) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300329] (-) TimerEvent: {}
+[0.370551] (global_messages) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.375601] (global_messages) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.375691] (global_messages) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.376153] (global_messages) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.380967] (global_messages) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400489] (-) TimerEvent: {}
+[0.494218] (global_messages) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500629] (-) TimerEvent: {}
+[0.559005] (global_messages) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.599252] (global_messages) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.600801] (-) TimerEvent: {}
+[0.604231] (global_messages) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.611981] (global_messages) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.622599] (global_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.634164] (global_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.665890] (global_messages) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.667704] (global_messages) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700972] (-) TimerEvent: {}
+[0.733869] (global_messages) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.755994] (global_messages) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.782948] (global_messages) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.790041] (global_messages) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.801047] (-) TimerEvent: {}
+[0.853859] (global_messages) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.854150] (global_messages) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.901162] (-) TimerEvent: {}
+[0.916326] (global_messages) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.917459] (global_messages) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.958457] (global_messages) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.001339] (-) TimerEvent: {}
+[1.101651] (-) TimerEvent: {}
+[1.147770] (global_messages) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.201828] (-) TimerEvent: {}
+[1.302119] (-) TimerEvent: {}
+[1.392405] (global_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.402217] (-) TimerEvent: {}
+[1.490215] (global_messages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.502386] (-) TimerEvent: {}
+[1.506911] (global_messages) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.507968] (global_messages) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.529898] (global_messages) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.530050] (global_messages) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.530098] (global_messages) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.530137] (global_messages) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.546380] (global_messages) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.582487] (global_messages) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.602464] (-) TimerEvent: {}
+[1.602991] (global_messages) StdoutLine: {'line': b'-- Generating done\n'}
+[1.610428] (global_messages) StdoutLine: {'line': b'-- Build files have been written to: /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages\n'}
+[1.618774] (global_messages) CommandEnded: {'returncode': 0}
+[1.619039] (global_messages) JobProgress: {'identifier': 'global_messages', 'progress': 'build'}
+[1.619056] (global_messages) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages', '--', '-j16', '-l16'], 'cwd': '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'narendra'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/narendra'), ('OLDPWD', '/home/narendra/Documents/rival'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '1973'), ('SYSTEMD_EXEC_PID', '2433'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5775'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'narendra'), ('JOURNAL_STREAM', '8:19116'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'narendra'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/naren-LOQ:@/tmp/.ICE-unix/2236,unix/naren-LOQ:/tmp/.ICE-unix/2236'), ('INVOCATION_ID', '3c0b36f2db964cbdaf3f5719ab53ff4c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3WL7H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:0f14191b-4307-4e30-b1ed-696f84f847a5'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.649587] (global_messages) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.658575] (global_messages) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.664311] (global_messages) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_global_messages\n'}
+[1.702640] (-) TimerEvent: {}
+[1.802869] (-) TimerEvent: {}
+[1.804388] (global_messages) StdoutLine: {'line': b'running egg_info\n'}
+[1.804772] (global_messages) StdoutLine: {'line': b'creating global_messages.egg-info\n'}
+[1.804855] (global_messages) StdoutLine: {'line': b'writing global_messages.egg-info/PKG-INFO\n'}
+[1.804889] (global_messages) StdoutLine: {'line': b'writing dependency_links to global_messages.egg-info/dependency_links.txt\n'}
+[1.805059] (global_messages) StdoutLine: {'line': b'writing top-level names to global_messages.egg-info/top_level.txt\n'}
+[1.805130] (global_messages) StdoutLine: {'line': b"writing manifest file 'global_messages.egg-info/SOURCES.txt'\n"}
+[1.806511] (global_messages) StdoutLine: {'line': b"reading manifest file 'global_messages.egg-info/SOURCES.txt'\n"}
+[1.806724] (global_messages) StdoutLine: {'line': b"writing manifest file 'global_messages.egg-info/SOURCES.txt'\n"}
+[1.824687] (global_messages) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_global_messages_egg\n'}
+[1.875574] (global_messages) StdoutLine: {'line': b'[  4%] Built target global_messages__cpp\n'}
+[1.879177] (global_messages) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/swerve_module_states__functions.c.o\x1b[0m\n'}
+[1.879640] (global_messages) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/controller__functions.c.o\x1b[0m\n'}
+[1.880404] (global_messages) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_c.dir/rosidl_generator_c/global_messages/msg/detail/swerve_module_state__functions.c.o\x1b[0m\n'}
+[1.881363] (global_messages) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.881634] (global_messages) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.881766] (global_messages) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.903017] (-) TimerEvent: {}
+[1.917437] (global_messages) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libglobal_messages__rosidl_generator_c.so\x1b[0m\n'}
+[1.945684] (global_messages) StdoutLine: {'line': b'[ 19%] Built target global_messages__rosidl_generator_c\n'}
+[1.952508] (global_messages) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.952750] (global_messages) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.953479] (global_messages) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.003139] (-) TimerEvent: {}
+[2.080493] (global_messages) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/controller__type_support.cpp.o\x1b[0m\n'}
+[2.080655] (global_messages) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/swerve_module_states__type_support.cpp.o\x1b[0m\n'}
+[2.081816] (global_messages) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/global_messages/msg/detail/swerve_module_state__type_support.cpp.o\x1b[0m\n'}
+[2.089845] (global_messages) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/controller__type_support.cpp.o\x1b[0m\n'}
+[2.092113] (global_messages) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/swerve_module_state__type_support.cpp.o\x1b[0m\n'}
+[2.092282] (global_messages) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/global_messages/msg/detail/dds_fastrtps/swerve_module_states__type_support.cpp.o\x1b[0m\n'}
+[2.096250] (global_messages) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/swerve_module_states__type_support.cpp.o\x1b[0m\n'}
+[2.096413] (global_messages) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/swerve_module_state__type_support.cpp.o\x1b[0m\n'}
+[2.096549] (global_messages) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/global_messages/msg/controller__type_support.cpp.o\x1b[0m\n'}
+[2.103234] (-) TimerEvent: {}
+[2.148691] (global_messages) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/swerve_module_states__type_support.cpp.o\x1b[0m\n'}
+[2.149108] (global_messages) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/controller__type_support.cpp.o\x1b[0m\n'}
+[2.149191] (global_messages) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_c.dir/rosidl_typesupport_c/global_messages/msg/swerve_module_state__type_support.cpp.o\x1b[0m\n'}
+[2.176990] (global_messages) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.181559] (global_messages) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/controller__type_support.c.o\x1b[0m\n'}
+[2.182025] (global_messages) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/swerve_module_state__type_support.c.o\x1b[0m\n'}
+[2.182178] (global_messages) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/global_messages/msg/detail/swerve_module_states__type_support.c.o\x1b[0m\n'}
+[2.204818] (-) TimerEvent: {}
+[2.219735] (global_messages) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libglobal_messages__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.222338] (global_messages) StdoutLine: {'line': b'[ 61%] Built target global_messages__rosidl_typesupport_c\n'}
+[2.228898] (global_messages) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/controller__type_support_c.cpp.o\x1b[0m\n'}
+[2.230061] (global_messages) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/swerve_module_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.230298] (global_messages) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/global_messages/msg/detail/swerve_module_states__type_support_c.cpp.o\x1b[0m\n'}
+[2.256253] (global_messages) StdoutLine: {'line': b'[ 68%] Built target global_messages__rosidl_typesupport_introspection_c\n'}
+[2.304932] (-) TimerEvent: {}
+[2.358448] (global_messages) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.394551] (global_messages) StdoutLine: {'line': b'[ 70%] Built target global_messages__rosidl_typesupport_cpp\n'}
+[2.405038] (-) TimerEvent: {}
+[2.465881] (global_messages) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.468694] (global_messages) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.505195] (-) TimerEvent: {}
+[2.522196] (global_messages) StdoutLine: {'line': b'[ 74%] Built target global_messages__rosidl_typesupport_fastrtps_cpp\n'}
+[2.523322] (global_messages) StdoutLine: {'line': b'[ 74%] Built target global_messages__rosidl_typesupport_introspection_cpp\n'}
+[2.524328] (global_messages) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libglobal_messages__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.578812] (global_messages) StdoutLine: {'line': b'[ 76%] Built target global_messages__rosidl_typesupport_fastrtps_c\n'}
+[2.595899] (global_messages) StdoutLine: {'line': b'[ 76%] Built target global_messages\n'}
+[2.605275] (-) TimerEvent: {}
+[2.613577] (global_messages) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[2.705478] (-) TimerEvent: {}
+[2.805824] (-) TimerEvent: {}
+[2.906090] (-) TimerEvent: {}
+[2.916802] (global_messages) StdoutLine: {'line': b'[ 78%] Built target global_messages__py\n'}
+[2.930645] (global_messages) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_swerve_module_state_s.c.o\x1b[0m\n'}
+[2.930861] (global_messages) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_controller_s.c.o\x1b[0m\n'}
+[2.930917] (global_messages) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_generator_py.dir/rosidl_generator_py/global_messages/msg/_swerve_module_states_s.c.o\x1b[0m\n'}
+[3.005290] (global_messages) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/global_messages/libglobal_messages__rosidl_generator_py.so\x1b[0m\n'}
+[3.006141] (-) TimerEvent: {}
+[3.039908] (global_messages) StdoutLine: {'line': b'[ 87%] Built target global_messages__rosidl_generator_py\n'}
+[3.055473] (global_messages) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.055652] (global_messages) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.055727] (global_messages) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/global_messages__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.106281] (-) TimerEvent: {}
+[3.117923] (global_messages) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.119336] (global_messages) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.120644] (global_messages) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.144536] (global_messages) StdoutLine: {'line': b'[100%] Built target global_messages__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.144676] (global_messages) StdoutLine: {'line': b'[100%] Built target global_messages__rosidl_typesupport_c__pyext\n'}
+[3.145428] (global_messages) StdoutLine: {'line': b'[100%] Built target global_messages__rosidl_typesupport_introspection_c__pyext\n'}
+[3.155715] (global_messages) CommandEnded: {'returncode': 0}
+[3.156610] (global_messages) JobProgress: {'identifier': 'global_messages', 'progress': 'install'}
+[3.163604] (global_messages) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages'], 'cwd': '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'narendra'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/narendra'), ('OLDPWD', '/home/narendra/Documents/rival'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '1973'), ('SYSTEMD_EXEC_PID', '2433'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5775'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'narendra'), ('JOURNAL_STREAM', '8:19116'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'narendra'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/naren-LOQ:@/tmp/.ICE-unix/2236,unix/naren-LOQ:/tmp/.ICE-unix/2236'), ('INVOCATION_ID', '3c0b36f2db964cbdaf3f5719ab53ff4c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3WL7H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:0f14191b-4307-4e30-b1ed-696f84f847a5'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.170025] (global_messages) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.170135] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/rosidl_interfaces/global_messages\n'}
+[3.170278] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.170312] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.170361] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_states.h\n'}
+[3.170390] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_state.h\n'}
+[3.170417] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.170477] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__functions.h\n'}
+[3.170508] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.h\n'}
+[3.170548] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__functions.c\n'}
+[3.170590] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__functions.c\n'}
+[3.170618] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__functions.c\n'}
+[3.170662] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.h\n'}
+[3.170690] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__functions.h\n'}
+[3.170733] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__functions.h\n'}
+[3.170763] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__struct.h\n'}
+[3.170799] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.h\n'}
+[3.170836] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.h\n'}
+[3.170874] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__struct.h\n'}
+[3.170919] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/controller.h\n'}
+[3.170957] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.171062] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/library_path.sh\n'}
+[3.171119] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/library_path.dsv\n'}
+[3.171200] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_c.so\n'}
+[3.171372] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_c.so" to ""\n'}
+[3.171409] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.171452] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.171480] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.171523] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_fastrtps_c.h\n'}
+[3.171550] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_fastrtps_c.h\n'}
+[3.171587] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.171625] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.171674] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_c.so\n'}
+[3.171831] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.171874] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.171911] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.171937] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_states.hpp\n'}
+[3.171979] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/controller.hpp\n'}
+[3.172006] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.172043] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/swerve_module_state.hpp\n'}
+[3.172080] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.172118] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__traits.hpp\n'}
+[3.172151] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.hpp\n'}
+[3.172184] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__builder.hpp\n'}
+[3.172219] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__builder.hpp\n'}
+[3.172259] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__struct.hpp\n'}
+[3.172302] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__builder.hpp\n'}
+[3.172342] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__traits.hpp\n'}
+[3.172399] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__traits.hpp\n'}
+[3.172441] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.hpp\n'}
+[3.172484] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__struct.hpp\n'}
+[3.172525] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__struct.hpp\n'}
+[3.172583] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.hpp\n'}
+[3.172643] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.172690] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.172716] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.172752] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.172778] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.172816] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/dds_fastrtps\n'}
+[3.172856] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.172892] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.172931] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.173088] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.173122] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.173158] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.173196] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.173230] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.173265] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_introspection_c.h\n'}
+[3.173304] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.c\n'}
+[3.173343] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.c\n'}
+[3.173382] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_introspection_c.h\n'}
+[3.173419] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.c\n'}
+[3.173465] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_introspection_c.h\n'}
+[3.173530] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_c.so\n'}
+[3.173672] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.173723] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_c.so\n'}
+[3.173879] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_c.so" to ""\n'}
+[3.173921] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages\n'}
+[3.173949] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg\n'}
+[3.173992] (global_messages) StdoutLine: {'line': b'-- Up-to-date: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail\n'}
+[3.174020] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.174062] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_states__type_support.cpp\n'}
+[3.174088] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__type_support.cpp\n'}
+[3.174124] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/swerve_module_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.174162] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__type_support.cpp\n'}
+[3.174202] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/include/global_messages/global_messages/msg/detail/controller__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.174264] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_cpp.so\n'}
+[3.174436] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.174470] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_cpp.so\n'}
+[3.174639] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_typesupport_cpp.so" to ""\n'}
+[3.174678] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/pythonpath.sh\n'}
+[3.174714] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/pythonpath.dsv\n'}
+[3.174785] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info\n'}
+[3.174851] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[3.174891] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[3.174930] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[3.174969] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[3.175046] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages\n'}
+[3.175102] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg\n'}
+[3.175136] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller.py\n'}
+[3.175172] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state.py\n'}
+[3.175208] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states.py\n'}
+[3.175247] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller_s.c\n'}
+[3.175287] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state_s.c\n'}
+[3.175327] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/__init__.py\n'}
+[3.175366] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states_s.c\n'}
+[3.175427] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.175477] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.175522] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.175570] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.175617] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/__init__.py\n'}
+[3.175653] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.175702] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/libglobal_messages__rosidl_generator_py.so\n'}
+[3.175760] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/_global_messages_s.ep.rosidl_typesupport_c.c\n'}
+[3.200740] (global_messages) StdoutLine: {'line': b"Listing '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages'...\n"}
+[3.200855] (global_messages) StdoutLine: {'line': b"Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/__init__.py'...\n"}
+[3.200899] (global_messages) StdoutLine: {'line': b"Listing '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg'...\n"}
+[3.200936] (global_messages) StdoutLine: {'line': b"Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/__init__.py'...\n"}
+[3.200970] (global_messages) StdoutLine: {'line': b"Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_controller.py'...\n"}
+[3.201003] (global_messages) StdoutLine: {'line': b"Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_state.py'...\n"}
+[3.201036] (global_messages) StdoutLine: {'line': b"Compiling '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/msg/_swerve_module_states.py'...\n"}
+[3.203943] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.204138] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.204225] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.204369] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.204462] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.204502] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages/global_messages/global_messages_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.204545] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_py.so\n'}
+[3.204600] (global_messages) StdoutLine: {'line': b'-- Set runtime path of "/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib/libglobal_messages__rosidl_generator_py.so" to ""\n'}
+[3.204633] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/Controller.idl\n'}
+[3.204674] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleState.idl\n'}
+[3.204723] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleStates.idl\n'}
+[3.204775] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/Controller.msg\n'}
+[3.204824] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleState.msg\n'}
+[3.204887] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/msg/SwerveModuleStates.msg\n'}
+[3.204959] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/package_run_dependencies/global_messages\n'}
+[3.205035] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/parent_prefix_path/global_messages\n'}
+[3.205088] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/ament_prefix_path.sh\n'}
+[3.205136] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/ament_prefix_path.dsv\n'}
+[3.205186] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/path.sh\n'}
+[3.205246] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/environment/path.dsv\n'}
+[3.205316] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.bash\n'}
+[3.205364] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.sh\n'}
+[3.205413] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.zsh\n'}
+[3.205471] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/local_setup.dsv\n'}
+[3.205530] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/package.dsv\n'}
+[3.205594] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/ament_index/resource_index/packages/global_messages\n'}
+[3.205673] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cExport.cmake\n'}
+[3.205741] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.205831] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.205887] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.205968] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_cppExport.cmake\n'}
+[3.206023] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.206079] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.206145] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.206197] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.206252] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cExport.cmake\n'}
+[3.206282] (-) TimerEvent: {}
+[3.206349] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.206404] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.206451] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.206494] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cppExport.cmake\n'}
+[3.206544] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messages__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.206599] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_pyExport.cmake\n'}
+[3.206650] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/export_global_messages__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.206710] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake-extras.cmake\n'}
+[3.206764] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.206817] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.206867] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.206929] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.206979] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.207028] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.207091] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messagesConfig.cmake\n'}
+[3.207131] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake/global_messagesConfig-version.cmake\n'}
+[3.207179] (global_messages) StdoutLine: {'line': b'-- Installing: /home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/package.xml\n'}
+[3.208797] (global_messages) CommandEnded: {'returncode': 0}
+[3.220944] (global_messages) JobEnded: {'identifier': 'global_messages', 'rc': 0}
+[3.221551] (pkg1) JobStarted: {'identifier': 'pkg1'}
+[3.226489] (pkg1) JobProgress: {'identifier': 'pkg1', 'progress': 'cmake'}
+[3.226797] (pkg1) Command: {'cmd': ['/usr/bin/cmake', '/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1', '-DCMAKE_INSTALL_PREFIX=/home/narendra/Documents/rival/turtleSIMjoystick/install/pkg1'], 'cwd': '/home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'narendra'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/narendra'), ('OLDPWD', '/home/narendra/Documents/rival'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '1973'), ('SYSTEMD_EXEC_PID', '2433'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5775'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'narendra'), ('JOURNAL_STREAM', '8:19116'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'narendra'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/naren-LOQ:@/tmp/.ICE-unix/2236,unix/naren-LOQ:/tmp/.ICE-unix/2236'), ('INVOCATION_ID', '3c0b36f2db964cbdaf3f5719ab53ff4c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3WL7H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:0f14191b-4307-4e30-b1ed-696f84f847a5'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages:/opt/ros/humble')]), 'shell': False}
+[3.273529] (pkg1) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.306495] (-) TimerEvent: {}
+[3.321513] (pkg1) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[3.327634] (pkg1) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.384387] (pkg1) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.390397] (pkg1) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.390499] (pkg1) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.390712] (pkg1) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.392869] (pkg1) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.406669] (-) TimerEvent: {}
+[3.456151] (pkg1) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.461308] (pkg1) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.461514] (pkg1) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.461955] (pkg1) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.463252] (pkg1) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.506829] (-) TimerEvent: {}
+[3.577685] (pkg1) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.606918] (-) TimerEvent: {}
+[3.637100] (pkg1) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.663001] (pkg1) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.665950] (pkg1) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.671198] (pkg1) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.679171] (pkg1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.689511] (pkg1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.707082] (-) TimerEvent: {}
+[3.718327] (pkg1) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.719955] (pkg1) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.780541] (pkg1) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.798842] (pkg1) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.807201] (-) TimerEvent: {}
+[3.827853] (pkg1) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.834171] (pkg1) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.894575] (pkg1) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.894778] (pkg1) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.907314] (-) TimerEvent: {}
+[3.956340] (pkg1) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.957408] (pkg1) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.991042] (pkg1) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[4.007463] (-) TimerEvent: {}
+[4.014102] (pkg1) StdoutLine: {'line': b'-- Found global_messages: 0.0.0 (/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/share/global_messages/cmake)\n'}
+[4.025742] (pkg1) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[4.074341] (pkg1) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.080310] (pkg1) StdoutLine: {'line': b'-- Generating done\n'}
+[4.082656] (pkg1) StdoutLine: {'line': b'-- Build files have been written to: /home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1\n'}
+[4.088851] (pkg1) CommandEnded: {'returncode': 0}
+[4.089454] (pkg1) JobProgress: {'identifier': 'pkg1', 'progress': 'build'}
+[4.090536] (pkg1) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1', '--', '-j16', '-l16'], 'cwd': '/home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'narendra'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/narendra'), ('OLDPWD', '/home/narendra/Documents/rival'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '1973'), ('SYSTEMD_EXEC_PID', '2433'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5775'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'narendra'), ('JOURNAL_STREAM', '8:19116'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'narendra'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/naren-LOQ:@/tmp/.ICE-unix/2236,unix/naren-LOQ:/tmp/.ICE-unix/2236'), ('INVOCATION_ID', '3c0b36f2db964cbdaf3f5719ab53ff4c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3WL7H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:0f14191b-4307-4e30-b1ed-696f84f847a5'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/narendra/Documents/rival/turtleSIMjoystick/build/pkg1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/narendra/Documents/rival/turtleSIMjoystick/install/global_messages:/opt/ros/humble')]), 'shell': False}
+[4.107596] (-) TimerEvent: {}
+[4.131962] (pkg1) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/node.dir/src/node.cpp.o\x1b[0m\n'}
+[4.207697] (-) TimerEvent: {}
+[4.307953] (-) TimerEvent: {}
+[4.408211] (-) TimerEvent: {}
+[4.508428] (-) TimerEvent: {}
+[4.608621] (-) TimerEvent: {}
+[4.708776] (-) TimerEvent: {}
+[4.808925] (-) TimerEvent: {}
+[4.909161] (-) TimerEvent: {}
+[5.009454] (-) TimerEvent: {}
+[5.109790] (-) TimerEvent: {}
+[5.210130] (-) TimerEvent: {}
+[5.310464] (-) TimerEvent: {}
+[5.410904] (-) TimerEvent: {}
+[5.511298] (-) TimerEvent: {}
+[5.609423] (pkg1) StderrLine: {'line': b'\x1b[01m\x1b[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid JoyPublisher::joyCallback(sensor_msgs::msg::Joy_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.609605] (pkg1) StderrLine: {'line': b'\x1b[01m\x1b[K/home/narendra/Documents/rival/turtleSIMjoystick/src/pkg1/src/node.cpp:40:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.609646] (pkg1) StderrLine: {'line': b'   40 |       bool \x1b[01;35m\x1b[Kflag\x1b[m\x1b[K = false;\n'}
+[5.609680] (pkg1) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[5.611396] (-) TimerEvent: {}
+[5.711740] (-) TimerEvent: {}
+[5.812084] (-) TimerEvent: {}
+[5.912433] (-) TimerEvent: {}
+[6.012805] (-) TimerEvent: {}
+[6.113146] (-) TimerEvent: {}
+[6.213471] (-) TimerEvent: {}
+[6.313827] (-) TimerEvent: {}
+[6.414192] (-) TimerEvent: {}
+[6.514564] (-) TimerEvent: {}
+[6.614921] (-) TimerEvent: {}
+[6.715243] (-) TimerEvent: {}
+[6.815576] (-) TimerEvent: {}
+[6.915888] (-) TimerEvent: {}
+[7.016216] (-) TimerEvent: {}
+[7.116476] (-) TimerEvent: {}
+[7.216807] (-) TimerEvent: {}
+[7.317146] (-) TimerEvent: {}
+[7.417386] (-) TimerEvent: {}
+[7.517621] (-) TimerEvent: {}
+[7.617847] (-) TimerEvent: {}
+[7.718170] (-) TimerEvent: {}
+[7.818406] (-) TimerEvent: {}
+[7.918655] (-) TimerEvent: {}
+[8.018976] (-) TimerEvent: {}
+[8.119200] (-) TimerEvent: {}
+[8.219509] (-) TimerEvent: {}
+[8.319732] (-) TimerEvent: {}
+[8.420054] (-) TimerEvent: {}
+[8.520363] (-) TimerEvent: {}
+[8.620587] (-) TimerEvent: {}
+[8.720900] (-) TimerEvent: {}
+[8.821223] (-) TimerEvent: {}
+[8.921454] (-) TimerEvent: {}
+[9.021767] (-) TimerEvent: {}
+[9.122086] (-) TimerEvent: {}
+[9.222337] (-) TimerEvent: {}
+[9.322613] (-) TimerEvent: {}
+[9.422914] (-) TimerEvent: {}
+[9.486911] (pkg1) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable node\x1b[0m\n'}
+[9.523185] (-) TimerEvent: {}
+[9.623585] (-) TimerEvent: {}
+[9.723961] (-) TimerEvent: {}
+[9.751454] (pkg1) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/node.dir/src/node.cpp.o: in function `JoyPublisher::joyCallback(std::shared_ptr<sensor_msgs::msg::Joy_<std::allocator<void> > >)':\n"}
+[9.751629] (pkg1) StderrLine: {'line': b"node.cpp:(.text._ZN12JoyPublisher11joyCallbackESt10shared_ptrIN11sensor_msgs3msg4Joy_ISaIvEEEE[_ZN12JoyPublisher11joyCallbackESt10shared_ptrIN11sensor_msgs3msg4Joy_ISaIvEEEE]+0x610): undefined reference to `discover_STM[abi:cxx11](unsigned short, unsigned short)'\n"}
+[9.775654] (pkg1) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[9.777046] (pkg1) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/node.dir/build.make:183: node] Error 1\n'}
+[9.777400] (pkg1) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/node.dir/all] Error 2\n'}
+[9.777564] (pkg1) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.779396] (pkg1) CommandEnded: {'returncode': 2}
+[9.782849] (pkg1) JobEnded: {'identifier': 'pkg1', 'rc': 2}
+[9.793328] (-) EventReactorShutdown: {}

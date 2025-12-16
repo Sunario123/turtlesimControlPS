@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "global_messages__py",
+		"source" : "/home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/global_messages__py"
+	}
+}

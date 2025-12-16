@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/budiman/RIVAL/cdc/src/global_messages
+CMAKE_SOURCE_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/src/global_messages
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/budiman/RIVAL/cdc/build/global_messages
+CMAKE_BINARY_DIR = /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,9 +142,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/budiman/RIVAL/cdc/build/global_messages/CMakeFiles /home/budiman/RIVAL/cdc/build/global_messages//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/CMakeFiles /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/budiman/RIVAL/cdc/build/global_messages/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/narendra/Documents/rival/turtleSIMjoystick/build/global_messages/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
